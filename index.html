@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO — REPLACE the name, description and URLs with your own -->
+  <title>Mathivanan — Photographer, Videographer &amp; Editor</title>
+  <meta name="description"
+    content="Portfolio of Mathivanan — photographer, videographer and editor specialising in portraits, weddings, fashion, travel and events. View the work and book a session.">
+  <meta name="theme-color" content="#111111">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mathivanan — Photographer, Videographer &amp; Editor">
+  <meta property="og:description"
+    content="Portraits, weddings, fashion, travel and events — photographed with a quiet, cinematic eye.">
+  <meta property="og:image" content="assets/images/hero/hero-bg-1600.webp">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon placeholder — REPLACE assets/icons/favicon.svg -->
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet">
+
+  <!-- Libraries -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ============ PAGE LOADER ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__mark">Mathivanan</span>
+      <span class="preloader__line"></span>
+      <span class="preloader__count"><span id="preloaderCount">0</span>%</span>
+    </div>
+  </div>
+
+  <!-- Reading progress line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ A. NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="container-fluid site-nav" aria-label="Main navigation">
+      <a class="site-logo" href="#home" aria-label="Mathivanan — home">Mathi<em>vanan</em></a>
+
+      <div class="site-menu" id="siteMenu">
+        <ul class="site-menu__list">
+          <li><a class="nav-link-lux" href="#home">Home</a></li>
+          <li><a class="nav-link-lux" href="#about">About</a></li>
+          <li><a class="nav-link-lux" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link-lux" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link-lux" href="#films">Films</a></li>
+          <li><a class="nav-link-lux" href="#services">Services</a></li>
+          <li><a class="nav-link-lux" href="#contact">Contact</a></li>
+        </ul>
+        <!-- REPLACE with your Instagram profile -->
+        <a class="site-menu__social" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+          aria-label="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"
+        aria-controls="siteMenu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ B. HERO ============ -->
+    <section class="hero hero--profile" id="home">
+      <div class="hero__media">
+        <!-- Hero background -->
+        <img src="assets/images/hero/hero-bg-1600.webp" srcset="assets/images/hero/hero-bg-900.webp 900w,
+                  assets/images/hero/hero-bg-1600.webp 1600w,
+                  assets/images/hero/hero-bg.webp 2400w" sizes="100vw"
+          alt="Moody lounge interior with warm ambient event lighting" fetchpriority="high">
+      </div>
+
+      <div class="container hero__content">
+        <!-- Stage: text left | large portrait centre | text right, with the headline laid across the portrait -->
+        <div class="hero__stage">
+          <div class="hero__side hero__side--left">
+            <div class="hero__intro-top">
+              <p class="hero__name" data-hero-fade>Mathivanan <span>— Photo · Film · Edit</span></p>
+              <p class="hero__sub" data-hero-fade>Photographer <i>|</i> Videographer <i>|</i> Editor</p>
+            </div>
+            <div class="hero__actions" data-hero-fade>
+              <a class="btn-lux btn-lux--accent" href="#portfolio"><span>View Portfolio</span></a>
+              <a class="btn-lux btn-lux--light" href="#contact"><span>Contact Me</span></a>
+            </div>
+          </div>
+
+          <!-- Profile block: portrait + rotating badge + floating chip (they follow the mouse on desktop) -->
+          <div class="hero__profile">
+            <span class="hero__outline" data-depth="-12" aria-hidden="true"></span>
+            <div class="hero__portrait" data-depth="14">
+              <!-- Profile portrait (4:5) -->
+              <img src="assets/images/hero/profile.webp" alt="Studio portrait of Mathivanan" width="900" height="1125"
+                fetchpriority="high">
+            </div>
+            <div class="hero__badge" data-depth="30" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="badgePath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
+                </defs>
+                <text>
+                  <textPath href="#badgePath" textLength="284" lengthAdjust="spacing">PHOTOGRAPHER • VIDEOGRAPHER •
+                    EDITOR •</textPath>
+                </text>
+              </svg>
+              <i class="bi bi-camera"></i>
+            </div>
+          </div>
+
+          <div class="hero__side hero__side--right">
+            <p class="hero__intro" data-hero-fade>Honest, cinematic photographs and films of people, places and
+              celebrations — shot and edited by one pair of hands.</p>
+            <div class="hero__chip" data-depth="-24">
+              <div class="hero__chip-inner"><strong>5+</strong><span>Years behind<br>the lens</span></div>
+            </div>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="line"><span>Capturing <br class="d-none d-xl-inline">Moments.</span></span>
+            <span class="line"><span><em>Creating <br class="d-none d-xl-inline">Memories.</em></span></span>
+          </h1>
+        </div>
+      </div>
+
+      <!-- Scrolling strip of specialities -->
+      <div class="marquee marquee--hero" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Portraits</span><span>Weddings</span><span>Fashion</span><span>Films</span><span>Editing</span><span>Travel</span><span>Events</span><span>Product</span>
+          <span>Portraits</span><span>Weddings</span><span>Fashion</span><span>Films</span><span>Editing</span><span>Travel</span><span>Events</span><span>Product</span>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to about section">
+        <span class="scroll-indicator__text">Scroll</span>
+        <span class="scroll-indicator__line"></span>
+      </a>
+    </section>
+
+    <!-- ============ C. ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row align-items-center g-5 gx-lg-6">
+          <div class="col-md-5">
+            <figure class="about__figure">
+              <!-- About portrait (4:5) -->
+              <div class="about__frame">
+                <div data-aos="img-reveal"><img src="assets/images/about/portrait.webp"
+                    alt="Outdoor architectural portrait of Mathivanan" loading="lazy" width="900" height="1125"></div>
+              </div>
+              <figcaption>Behind the lens since 2021</figcaption>
+            </figure>
+          </div>
+
+          <div class="col-md-7">
+            <p class="eyebrow" data-aos="fade-up">01 — About Me</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">I photograph, film and edit the <em>quiet
+                seconds</em> in between.</h2>
+            <p class="lead-text" data-aos="fade-up" data-aos-delay="140">
+              I'm Mathivanan — a photographer, videographer and editor drawn to honest light and unposed emotion. For
+              over five years I&#39;ve worked with couples, brands and publications to turn fleeting moments into images
+              and films that last.
+            </p>
+            <div class="row g-4 about__columns" data-aos="fade-up" data-aos-delay="200">
+              <div class="col-sm-6">
+                <h3 class="about__subtitle">Experience</h3>
+                <p>From intimate weddings to editorial fashion and commercial campaigns, my work has taken me across
+                  cities, coastlines and mountains — always with the same care for detail.</p>
+              </div>
+              <div class="col-sm-6">
+                <h3 class="about__subtitle">Approach</h3>
+                <p>I keep sessions relaxed and unhurried. I watch, I listen, and I wait for the frame that feels true —
+                  then edit every photograph and film myself, with a restrained, timeless grade.</p>
+              </div>
+            </div>
+
+            <!-- Number counters — REPLACE data-count values with your own -->
+            <dl class="stats" data-aos="fade-up" data-aos-delay="240">
+              <div class="stats__item">
+                <dd><span class="counter" data-count="5">0</span>+</dd>
+                <dt>Years of Experience</dt>
+              </div>
+              <div class="stats__item">
+                <dd><span class="counter" data-count="100">0</span>+</dd>
+                <dt>Projects Completed</dt>
+              </div>
+              <div class="stats__item">
+                <dd><span class="counter" data-count="200">0</span>+</dd>
+                <dt>Happy Clients</dt>
+              </div>
+              <div class="stats__item">
+                <dd><span class="counter" data-count="50" data-suffix="K">0</span>+</dd>
+                <dt>Photos Captured</dt>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ D. CATEGORIES ============ -->
+    <section class="section section--alt" id="categories">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-aos="fade-up">02 — Specialities</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Photography <em>Categories</em></h2>
+          </div>
+          <p class="section-head__note" data-aos="fade-up" data-aos-delay="140">Eight disciplines, one way of seeing.
+            Choose a category to open its gallery.</p>
+        </header>
+
+        <!-- Each card opens the gallery filtered by data-filter. REPLACE images freely. -->
+        <!-- Auto-sliding carousel: moves by itself and pauses while the mouse is over it -->
+        <div class="swiper category-swiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="portraits">
+                <img src="assets/images/portraits/DSC09846.webp"
+                  alt="Editorial portrait of a woman wearing dark sunglasses" loading="lazy" width="700" height="930">
+                <span class="category-card__body"><span class="category-card__num">01</span><span
+                    class="category-card__title">Portrait Photography</span><span class="category-card__cta">View
+                    gallery <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="weddings">
+                <img src="assets/images/wedding/DSC02538.webp"
+                  alt="South Indian bride in a red and blue silk saree by window light" loading="lazy" width="700"
+                  height="930">
+                <span class="category-card__body"><span class="category-card__num">02</span><span
+                    class="category-card__title">Wedding Photography</span><span class="category-card__cta">View gallery
+                    <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="fashion">
+                <img src="assets/images/fashion/109A0101.webp"
+                  alt="Fashion portrait in a black sequin gown against a warm coral backdrop" loading="lazy" width="700"
+                  height="930">
+                <span class="category-card__body"><span class="category-card__num">03</span><span
+                    class="category-card__title">Fashion Photography</span><span class="category-card__cta">View gallery
+                    <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="nature">
+                <img src="assets/images/nature/p6.webp" alt="Sunlit golden-hour meadow framed by tall trees"
+                  loading="lazy" width="700" height="930">
+                <span class="category-card__body"><span class="category-card__num">04</span><span
+                    class="category-card__title">Nature Photography</span><span class="category-card__cta">View gallery
+                    <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="travel">
+                <img src="assets/images/travel/20260726_112129.webp"
+                  alt="Traveller seated in an open SUV beside misty forest trees" loading="lazy" width="700"
+                  height="930">
+                <span class="category-card__body"><span class="category-card__num">05</span><span
+                    class="category-card__title">Travel Photography</span><span class="category-card__cta">View gallery
+                    <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="events">
+                <img src="assets/images/events/4X5A0198.webp"
+                  alt="Live cultural fest performer under purple and gold stage spotlights" loading="lazy" width="700"
+                  height="930">
+                <span class="category-card__body"><span class="category-card__num">06</span><span
+                    class="category-card__title">Events Photography</span><span class="category-card__cta">View gallery
+                    <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="product">
+                <img src="assets/images/product/080A2369.webp" alt="Artisanal Baby Swiss cheese packaging flat lay"
+                  loading="lazy" width="700" height="930">
+                <span class="category-card__body"><span class="category-card__num">07</span><span
+                    class="category-card__title">Product Photography</span><span class="category-card__cta">View gallery
+                    <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="category-card" href="#gallery" data-filter="lifestyle">
+                <img src="assets/images/lifestyle/IMG_20260726_120714.webp"
+                  alt="Candid outdoor lifestyle portrait beside bamboo foliage" loading="lazy" width="700" height="930">
+                <span class="category-card__body"><span class="category-card__num">08</span><span
+                    class="category-card__title">Lifestyle Photography</span><span class="category-card__cta">View
+                    gallery <i class="bi bi-arrow-right"></i></span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ E. FEATURED PORTFOLIO (masonry, rendered from script.js) ============ -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-aos="fade-up">03 — Selected Work</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Featured <em>Portfolio</em></h2>
+          </div>
+          <p class="section-head__note" data-aos="fade-up" data-aos-delay="140">A small edit of recent favourites.
+            Select any photograph to view it full screen.</p>
+        </header>
+
+        <div class="masonry" id="portfolioGrid"><!-- items injected by script.js --></div>
+      </div>
+    </section>
+
+    <!-- ============ F. CINEMATIC SHOWCASE ============ -->
+    <section class="cinematic" aria-label="Showcase">
+      <div class="container cinematic__head">
+        <p class="eyebrow eyebrow--light">The Philosophy</p>
+        <h2 class="cinematic__title">
+          <span class="line"><span>Every frame is a feeling <em>waiting to be kept.</em></span></span>
+        </h2>
+      </div>
+
+      <div class="cinematic__media">
+        <div class="cinematic__wing cinematic__wing--left" aria-hidden="true">
+          <span class="cinematic__sprockets"></span>
+          <span class="cinematic__beam"></span>
+          <div class="cinematic__wing-inner">
+            <span class="cinematic__tag"><i class="cinematic__rec"></i> Showreel · 16:9</span>
+            <div class="cinematic__rail">
+              <div class="cinematic__rail-track">
+                <span>Cinematography</span><span>Colour Grade</span><span>Event Film</span><span>24 FPS</span>
+                <span>Cinematography</span><span>Colour Grade</span><span>Event Film</span><span>24 FPS</span>
+              </div>
+            </div>
+            <span class="cinematic__tag">Full HD · Stereo</span>
+          </div>
+        </div>
+
+        <div class="cinematic__frame">
+          <!-- Wide cinematic showcase: looping muted film with poster fallback -->
+          <video
+            src="https://res.cloudinary.com/dgmwttjo/video/upload/q_auto/v1797434885/portfolio/films/zura-fest-aftermovie.mp4"
+            poster="assets/images/events/cinematic-stage.webp" autoplay muted loop playsinline preload="metadata"
+            aria-hidden="true"></video>
+          <span class="cinematic__brackets" aria-hidden="true"></span>
+        </div>
+
+        <div class="cinematic__wing cinematic__wing--right" aria-hidden="true">
+          <span class="cinematic__beam"></span>
+          <div class="cinematic__wing-inner">
+            <span class="cinematic__tag">01 · Featured Cut</span>
+            <div class="cinematic__rail cinematic__rail--reverse">
+              <div class="cinematic__rail-track">
+                <span>Zura Fest ’26</span><span>Sound Design</span><span>Motion Edit</span><span>Mathivanan</span>
+                <span>Zura Fest ’26</span><span>Sound Design</span><span>Motion Edit</span><span>Mathivanan</span>
+              </div>
+            </div>
+            <span class="cinematic__eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <span class="cinematic__sprockets"></span>
+        </div>
+      </div>
+
+      <div class="container cinematic__foot">
+        <p class="cinematic__text">Light fades, people change, places move on. A photograph holds them still — a film
+          lets them breathe again.</p>
+      </div>
+    </section>
+
+    <!-- ============ G. GALLERY (filterable, rendered from script.js) ============ -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-aos="fade-up">04 — The Archive</p>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Photography <em>Gallery</em></h2>
+        </header>
+      </div>
+
+      <!-- Moving gallery: two rows of photos drift in opposite directions and pause on hover (built by script.js) -->
+      <div class="reel" id="galleryReel" data-aos="fade-up"></div>
+
+      <div class="container">
+
+        <div class="filters" id="galleryFilters" role="group" aria-label="Filter gallery by category" data-aos="fade-up"
+          data-aos-delay="120">
+          <button class="filters__btn is-active" type="button" data-filter="all" aria-pressed="true">All Photos</button>
+          <button class="filters__btn" type="button" data-filter="portraits" aria-pressed="false">Portraits</button>
+          <button class="filters__btn" type="button" data-filter="weddings" aria-pressed="false">Weddings</button>
+          <button class="filters__btn" type="button" data-filter="fashion" aria-pressed="false">Fashion</button>
+          <button class="filters__btn" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+          <button class="filters__btn" type="button" data-filter="travel" aria-pressed="false">Travel</button>
+          <button class="filters__btn" type="button" data-filter="events" aria-pressed="false">Events</button>
+          <button class="filters__btn" type="button" data-filter="product" aria-pressed="false">Product</button>
+          <button class="filters__btn" type="button" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite"><!-- items injected by script.js --></div>
+      </div>
+    </section>
+
+    <!-- Large outlined text band -->
+    <div class="marquee marquee--band" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Photography</span><span>Videography</span><span>Editing</span>
+        <span>Photography</span><span>Videography</span><span>Editing</span>
+      </div>
+    </div>
+
+    <!-- ============ H. FILMS & REELS (rendered from script.js) ============ -->
+    <section class="section section--dark films-section" id="films">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--light" data-aos="fade-up">05 — Motion &amp; Reels</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Cinematic <em>Films</em></h2>
+          </div>
+          <p class="section-head__note" data-aos="fade-up" data-aos-delay="140">Event aftermovies, bridal stories,
+            commercial food films and rhythm-led edits — shot, graded and cut in-house.</p>
+        </header>
+
+        <div id="filmFeature" data-aos="fade-up"><!-- featured film injected by script.js --></div>
+
+        <div class="films-bar" data-aos="fade-up">
+          <div>
+            <p class="eyebrow eyebrow--light films-bar__eyebrow">Vertical Reels</p>
+            <h3 class="films-bar__title">Short-form edits &amp; client stories</h3>
+          </div>
+          <div class="swiper-controls">
+            <button class="swiper-btn" id="filmPrev" type="button" aria-label="Previous reel"><i
+                class="bi bi-arrow-left"></i></button>
+            <button class="swiper-btn" id="filmNext" type="button" aria-label="Next reel"><i
+                class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <div class="swiper film-swiper" data-aos="fade-up" data-aos-delay="100">
+          <div class="swiper-wrapper" id="filmReelTrack"><!-- reels injected by script.js --></div>
+          <div class="swiper-pagination film-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ I. SERVICES ============ -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-aos="fade-up">06 — What I Offer</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">My <em>Services</em></h2>
+          </div>
+          <p class="section-head__note" data-aos="fade-up" data-aos-delay="140">Photography, film and post-production
+            under one roof — every commission is tailored.</p>
+        </header>
+
+        <!-- "Learn More" jumps to the contact form and pre-selects the service -->
+        <div class="row g-0 services">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <article class="service-card">
+              <i class="bi bi-heart service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Wedding Photography</h3>
+              <p>Full-day, documentary-style coverage of your celebration — from the quiet morning to the last dance.
+              </p>
+              <a class="link-lux" href="#contact" data-service="Wedding Photography">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <article class="service-card">
+              <i class="bi bi-person service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Portrait Sessions</h3>
+              <p>Individual, couple and family portraits in studio or on location, guided gently and never forced.</p>
+              <a class="link-lux" href="#contact" data-service="Portrait Sessions">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <article class="service-card">
+              <i class="bi bi-gem service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Fashion Photography</h3>
+              <p>Editorials, lookbooks and campaigns with a clean, considered aesthetic for designers and labels.</p>
+              <a class="link-lux" href="#contact" data-service="Fashion Photography">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <article class="service-card">
+              <i class="bi bi-box-seam service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Commercial Photography</h3>
+              <p>Product, brand and interior imagery that gives your business a consistent, premium visual identity.</p>
+              <a class="link-lux" href="#contact" data-service="Commercial Photography">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <article class="service-card">
+              <i class="bi bi-calendar-event service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Event Coverage</h3>
+              <p>Conferences, launches, concerts and private parties, covered discreetly and delivered quickly.</p>
+              <a class="link-lux" href="#contact" data-service="Event Coverage">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <article class="service-card">
+              <i class="bi bi-compass service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Travel Photography</h3>
+              <p>Destination stories for tourism boards, hotels and magazines — landscapes, culture and people.</p>
+              <a class="link-lux" href="#contact" data-service="Travel Photography">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <article class="service-card">
+              <i class="bi bi-camera-reels service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Cinematic Videography</h3>
+              <p>Wedding films, brand stories and reels shot with a cinematic eye — in 4K, with clean sound and natural
+                light.</p>
+              <a class="link-lux" href="#contact" data-service="Cinematic Videography">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <article class="service-card">
+              <i class="bi bi-film service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Video Editing</h3>
+              <p>Story-led cuts, colour grading, sound design and titles for films, social content and showreels.</p>
+              <a class="link-lux" href="#contact" data-service="Video Editing">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <article class="service-card">
+              <i class="bi bi-sliders service-card__icon" aria-hidden="true"></i>
+              <h3 class="service-card__title">Photo Retouching</h3>
+              <p>Natural skin work, colour correction and consistent grading that keeps every image true to the moment.
+              </p>
+              <a class="link-lux" href="#contact" data-service="Photo Retouching">Learn More <i
+                  class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ J. TESTIMONIALS (Swiper) ============ -->
+    <!-- Sample reviews — REPLACE with real client words and photos before publishing -->
+    <section class="section section--dark" id="testimonials">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--light" data-aos="fade-up">07 — Kind Words</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Client <em>Testimonials</em></h2>
+          </div>
+          <div class="swiper-controls" data-aos="fade-up" data-aos-delay="140">
+            <button class="swiper-btn" id="testimonialPrev" type="button" aria-label="Previous testimonial"><i
+                class="bi bi-arrow-left"></i></button>
+            <button class="swiper-btn" id="testimonialNext" type="button" aria-label="Next testimonial"><i
+                class="bi bi-arrow-right"></i></button>
+          </div>
+        </header>
+
+        <div class="swiper testimonial-swiper" data-aos="fade-up" data-aos-delay="160">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <figure class="testimonial">
+                <div class="testimonial__stars" role="img" aria-label="Rated 5 out of 5"><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <blockquote>“Mathivanan made us forget the camera was there. Our wedding photographs feel exactly like
+                  the day did — warm, honest and full of life.”</blockquote>
+                <figcaption>
+                  <img src="assets/images/testimonials/client-1.webp" alt="Priya Karthikeyan" loading="lazy" width="80"
+                    height="80">
+                  <span><strong>Priya Karthikeyan</strong><small>Wedding client</small></span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="swiper-slide">
+              <figure class="testimonial">
+                <div class="testimonial__stars" role="img" aria-label="Rated 5 out of 5"><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <blockquote>“The campaign images lifted our whole brand. Sharp eye, calm on set, and the final edit
+                  arrived ahead of schedule.”</blockquote>
+                <figcaption>
+                  <img src="assets/images/testimonials/client-2.webp" alt="Senthil Subramanian" loading="lazy" width="80"
+                    height="80">
+                  <span><strong>Senthil Subramanian</strong><small>Creative director</small></span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="swiper-slide">
+              <figure class="testimonial">
+                <div class="testimonial__stars" role="img" aria-label="Rated 5 out of 5"><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <blockquote>“I'm usually awkward in photos. Mathivanan kept things easy and the portraits are the best
+                  I've ever had taken.”</blockquote>
+                <figcaption>
+                  <img src="assets/images/testimonials/client-3.webp" alt="Keerthana Selvam" loading="lazy" width="80"
+                    height="80">
+                  <span><strong>Keerthana Selvam</strong><small>Portrait session</small></span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="swiper-slide">
+              <figure class="testimonial">
+                <div class="testimonial__stars" role="img" aria-label="Rated 5 out of 5"><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <blockquote>“He covered our three-day festival without missing a beat. The energy of every night is
+                  right there in the pictures.”</blockquote>
+                <figcaption>
+                  <img src="assets/images/testimonials/client-4.webp" alt="Aravind Murugan" loading="lazy" width="80"
+                    height="80">
+                  <span><strong>Aravind Murugan</strong><small>Event organiser</small></span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="swiper-pagination testimonial-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ K. INSTAGRAM ============ -->
+    <section class="section section--tight" id="instagram">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-aos="fade-up">08 — Instagram</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Follow the <em>Journey</em></h2>
+          </div>
+          <!-- REPLACE with your Instagram profile -->
+          <a class="btn-lux btn-lux--dark" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+            data-aos="fade-up" data-aos-delay="140"><span><i class="bi bi-instagram"></i> Follow Me</span></a>
+        </header>
+      </div>
+
+      <div class="insta-grid" data-aos="fade-up">
+        <a class="insta-item" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+          aria-label="View on Instagram">
+          <img src="assets/images/wedding/DSC02443.webp"
+            alt="South Indian bride in a pink silk saree with jasmine flowers" loading="lazy" width="600"
+            height="600"><i class="bi bi-instagram"></i>
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+          aria-label="View on Instagram">
+          <img src="assets/images/fashion/109A0185.webp" alt="Editorial portrait in a black sequin dress" loading="lazy"
+            width="600" height="600"><i class="bi bi-instagram"></i>
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+          aria-label="View on Instagram">
+          <img src="assets/images/events/4X5A0204.webp"
+            alt="Stage speaker framed by vivid magenta and white concert lights" loading="lazy" width="600"
+            height="600"><i class="bi bi-instagram"></i>
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+          aria-label="View on Instagram">
+          <img src="assets/images/product/080A2301.webp" alt="Artisanal Cheddar cheese kraft packaging" loading="lazy"
+            width="600" height="600"><i class="bi bi-instagram"></i>
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+          aria-label="View on Instagram">
+          <img src="assets/images/wedding/109A3944.webp"
+            alt="Bride in an embroidered crimson lehenga and kundan jewellery" loading="lazy" width="600"
+            height="600"><i class="bi bi-instagram"></i>
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener"
+          aria-label="View on Instagram">
+          <img src="assets/images/travel/20260726_124713.webp"
+            alt="Rider on an orange sportbike along a lush green road" loading="lazy" width="600" height="600"><i
+            class="bi bi-instagram"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ L. CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="row g-5 gx-lg-6">
+          <div class="col-lg-5">
+            <p class="eyebrow" data-aos="fade-up">09 — Contact</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Let's create something <em>beautiful</em>.
+            </h2>
+            <p class="lead-text" data-aos="fade-up" data-aos-delay="140">Tell me about your day, your brand or your
+              idea. I usually reply within two working days.</p>
+
+            <!-- REPLACE all contact details below -->
+            <ul class="contact-list" data-aos="fade-up" data-aos-delay="200">
+              <li><i class="bi bi-envelope" aria-hidden="true"></i>
+                <div><span>Email</span><a href="mailto:hello@example.com">hello@example.com</a></div>
+              </li>
+              <li><i class="bi bi-telephone" aria-hidden="true"></i>
+                <div><span>Phone</span><a href="tel:+910000000000">+91 00000 00000</a></div>
+              </li>
+              <li><i class="bi bi-geo-alt" aria-hidden="true"></i>
+                <div><span>Location</span>
+                  <p>Chennai, India — available worldwide</p>
+                </div>
+              </li>
+              <li><i class="bi bi-instagram" aria-hidden="true"></i>
+                <div><span>Instagram</span><a href="https://www.instagram.com/yourusername" target="_blank"
+                    rel="noopener">@yourusername</a></div>
+              </li>
+            </ul>
+
+            <a class="btn-lux btn-lux--whatsapp" href="https://wa.me/910000000000" target="_blank" rel="noopener"
+              data-aos="fade-up" data-aos-delay="240"><span><i class="bi bi-whatsapp"></i> Chat on WhatsApp</span></a>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="120">
+            <!-- Frontend-only form: validates in the browser, then opens the visitor's own
+                 email app with the message filled in. Nothing is stored or sent by this page.
+                 REPLACE data-email with the address that should receive enquiries. -->
+            <!-- Rotating badge on the corner of the form -->
+            <div class="spin-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="spinBadgePath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
+                </defs>
+                <text>
+                  <textPath href="#spinBadgePath" textLength="284" lengthAdjust="spacing">BOOK A SESSION • LET'S TALK •
+                    SAY HELLO •</textPath>
+                </text>
+              </svg>
+              <i class="bi bi-arrow-down-right"></i>
+            </div>
+            <form class="contact-form" id="contactForm" data-email="hello@example.com" novalidate>
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <label class="form-label" for="fullName">Full Name</label>
+                  <input class="form-control" id="fullName" name="name" type="text" autocomplete="name" required
+                    minlength="2">
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Email Address</label>
+                  <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="phone">Phone Number</label>
+                  <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel" required>
+                  <div class="invalid-feedback">Please enter a valid phone number (7–15 digits).</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="service">Photography Service</label>
+                  <select class="form-select" id="service" name="service" required>
+                    <option value="" selected disabled>Select a service</option>
+                    <option>Wedding Photography</option>
+                    <option>Portrait Sessions</option>
+                    <option>Fashion Photography</option>
+                    <option>Commercial Photography</option>
+                    <option>Event Coverage</option>
+                    <option>Travel Photography</option>
+                    <option>Cinematic Videography</option>
+                    <option>Video Editing</option>
+                    <option>Photo Retouching</option>
+                    <option>Something else</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose a service.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Message</label>
+                  <textarea class="form-control" id="message" name="message" rows="5" required
+                    minlength="10"></textarea>
+                  <div class="invalid-feedback">Please write a short message (at least 10 characters).</div>
+                </div>
+                <div class="col-12 contact-form__footer">
+                  <button class="btn-lux btn-lux--dark" type="submit"><span>Send via Email <i
+                        class="bi bi-arrow-up-right"></i></span></button>
+                  <p class="contact-form__hint">This opens your email app with the message ready to send.</p>
+                </div>
+              </div>
+              <p class="contact-form__status" id="formStatus" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ L. FOOTER ============ -->
+  <footer class="site-footer">
+    <!-- Footer background image -->
+    <div class="site-footer__bg" aria-hidden="true">
+      <img src="assets/images/hero/footer-bg.webp" alt="" loading="lazy">
+    </div>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <a class="site-logo site-logo--footer" href="#home">Mathi<em>vanan</em></a>
+          <p class="site-footer__intro">Photographer, videographer and editor creating honest, cinematic images and
+            films of people, places and celebrations.</p>
+        </div>
+        <div class="col-6 col-lg-3 offset-lg-1">
+          <h2 class="site-footer__heading">Quick Links</h2>
+          <ul class="site-footer__links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#films">Films</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="site-footer__heading">Follow</h2>
+          <!-- REPLACE social links -->
+          <div class="site-footer__social">
+            <a href="https://www.instagram.com/yourusername" target="_blank" rel="noopener" aria-label="Instagram"><i
+                class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Large closing line; the words rise in as it scrolls into view -->
+      <a class="site-footer__big section-title" href="#contact">Let's create <em>together.</em></a>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span id="year">2026</span> Mathivanan Photography. All rights reserved.</p>
+        <a class="link-lux link-lux--light" href="#home">Back to top <i class="bi bi-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating back-to-top -->
+  <a class="back-to-top" id="backToTop" href="#home" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+  <!-- ============ LIGHTBOX (shared by portfolio + gallery) ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__btn lightbox__close" type="button" data-lb="close" aria-label="Close viewer"><i
+        class="bi bi-x-lg"></i></button>
+    <button class="lightbox__btn lightbox__prev" type="button" data-lb="prev" aria-label="Previous image"><i
+        class="bi bi-arrow-left"></i></button>
+    <button class="lightbox__btn lightbox__next" type="button" data-lb="next" aria-label="Next image"><i
+        class="bi bi-arrow-right"></i></button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightboxImg" src="" alt="">
+      <figcaption class="lightbox__bar">
+        <span class="lightbox__caption" id="lightboxCaption"></span>
+        <span class="lightbox__counter" id="lightboxCounter"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- ============ VIDEO LIGHTBOX (films + reels) ============ -->
+  <div class="lightbox lightbox--video" id="videoLightbox" role="dialog" aria-modal="true" aria-label="Video player"
+    hidden>
+    <button class="lightbox__btn lightbox__close" type="button" data-vlb="close" aria-label="Close video player"><i
+        class="bi bi-x-lg"></i></button>
+    <button class="lightbox__btn lightbox__prev" type="button" data-vlb="prev" aria-label="Previous film"><i
+        class="bi bi-arrow-left"></i></button>
+    <button class="lightbox__btn lightbox__next" type="button" data-vlb="next" aria-label="Next film"><i
+        class="bi bi-arrow-right"></i></button>
+    <figure class="lightbox__figure lightbox__figure--video">
+      <div class="lightbox__video-wrap" id="videoLightboxWrap">
+        <video class="lightbox__video" id="lightboxVideo" controls playsinline preload="metadata"></video>
+      </div>
+      <figcaption class="lightbox__bar">
+        <span class="lightbox__caption" id="videoLightboxCaption"></span>
+        <span class="lightbox__counter" id="videoLightboxCounter"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
+</body>
+
+</html>
