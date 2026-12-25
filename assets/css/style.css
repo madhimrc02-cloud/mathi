@@ -1855,7 +1855,7 @@ p {
 .back-to-top {
   position: fixed;
   right: 1.25rem;
-  bottom: 1.25rem;
+  bottom: 4.25rem;
   z-index: 900;
   width: 48px;
   height: 48px;
@@ -3074,7 +3074,7 @@ body.is-loaded .preloader__inner {
   .cinematic__title { font-size: clamp(1rem, 4.2vw, 1.35rem); }
   .contact-form__footer .btn-lux { width: 100%; }
   .site-footer__bottom { flex-direction: column; align-items: flex-start; padding-bottom: 5rem; }
-  .back-to-top { width: 42px; height: 42px; right: .9rem; bottom: .9rem; }
+  .back-to-top { width: 42px; height: 42px; right: .9rem; bottom: 4rem; }
   .swiper-btn { width: 46px; height: 46px; }
   .lightbox__caption { font-size: 1.05rem; }
 }
