@@ -964,5 +964,5 @@
   });
 
   const yearEl = $('#year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  if (yearEl) yearEl.textContent = Math.max(2027, new Date().getFullYear());
 })();
